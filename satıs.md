@@ -148,3 +148,4 @@ Kitleyi edin
 Yeniden Kullanim
 1 sutun -> 7 kanal
 Eskiden kod siperdi. Artik dagitim yeni siper.
+
